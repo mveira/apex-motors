@@ -135,3 +135,9 @@ The project uses Tailwind CSS with a custom color scheme. Update `app/globals.cs
 ## License
 
 © 2026 Car Nation. All rights reserved.
+
+<!-- shared-seo:start -->
+## SEO
+
+Use the [shared SEO entry point](SEO.md) for strategy, Google guidance, task definitions and measurement. Project-specific plans, work and results stay in this project.
+<!-- shared-seo:end -->
